@@ -1,29 +1,30 @@
 # MAFotos
 
-Visor y organizador de fotos para el ordenador y el móvil: tus carpetas por días, etiquetas con niveles, búsquedas que se rellenan solas, álbumes en tu orden, personas y mascotas reconocidas en tu equipo, repetidas, editor completo y vídeos con tus fotos.
+Visor y organizador de fotos para el ordenador y el móvil: tus carpetas por días, etiquetas con niveles y etiquetas automáticas de lo que se ve en cada foto, búsquedas que se rellenan solas, álbumes en tu orden, personas y mascotas reconocidas en tu equipo, repetidas, editor completo y vídeos con tus fotos.
 
 **Aplicación gratuita para Windows y Android desarrollada por [Masoft.es](https://masoft.es)**
 
-- **Windows 1.9.1:** [instalador](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v1.9.1/MAFotos_Setup_v1.9.1.exe) o [ejecutable único](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v1.9.1/MAFotos_v1.9.1.exe)
-- **Android 2.7.1:** [APK](https://github.com/MaSoft/MAFotos/releases/download/android-v2.7.1/MAFotos-2.7.1.apk)
+- **Windows 2.0.0:** [instalador](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.0.0/MAFotos_Setup_v2.0.0.exe) o [ejecutable único](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.0.0/MAFotos_v2.0.0.exe)
+- **Android 3.3.0:** [APK](https://github.com/MaSoft/MAFotos/releases/download/android-v3.3.0/MAFotos-3.3.0.apk)
 
 Más información y los manuales también en [masoft.es](https://masoft.es/descargas.html#mafotos).
 
 ![MAFotos en el ordenador y en el móvil](capturas/01-portada-portada.webp)
 
-El PC y el móvil se emparejan con un código QR y hablan por la Wi-Fi, cifrado: desde el móvil se ven las carpetas del PC sin copiarlas y el móvil recibe las etiquetas, las personas y las mascotas para buscar. Las fotos no salen de tus equipos.
+El PC y el móvil se emparejan con un código QR y hablan por la Wi-Fi, cifrado: desde el móvil se ven las carpetas del PC sin copiarlas y el móvil recibe las etiquetas (también las automáticas), las personas y las mascotas para buscar. Las fotos no salen de tus equipos.
 
-## Windows 1.9.1
+## Windows 2.0.0
 
-**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MAFotos/releases/tag/escritorio-v1.9.1)
+**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MAFotos/releases/tag/escritorio-v2.0.0)
 
-- **Instalador:** [`MAFotos_Setup_v1.9.1.exe`](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v1.9.1/MAFotos_Setup_v1.9.1.exe) · 823 MB · SHA-256 `f08c523051a3c4f49da5f0494e08f092c835aa321d9cd4795c4c03c96fe38ef7`
-- **Ejecutable único (sin instalar):** [`MAFotos_v1.9.1.exe`](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v1.9.1/MAFotos_v1.9.1.exe) · 979 MB · SHA-256 `6f0a877834d83e71a9d63254dab0409f29ff67617558d14c023a76c04efe622f`
+- **Instalador:** [`MAFotos_Setup_v2.0.0.exe`](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.0.0/MAFotos_Setup_v2.0.0.exe) · 1,4 GB · SHA-256 `130cb13a0585e244296c4644b599e94a21e3568cfb93a555f38976f4e7b12f10`
+- **Ejecutable único (sin instalar):** [`MAFotos_v2.0.0.exe`](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.0.0/MAFotos_v2.0.0.exe) · 1,6 GB · SHA-256 `99f2e7ea85fa9a0323129923c790868f94da92e51c7b396cdb933b83943a46b8`
 
 ### Qué hace
-- Fotos por días: todo lo de tus carpetas en una rejilla con un título por día; filtro por año, mes, etiquetas y estrellas.
+- Fotos por días: todo lo de tus carpetas en una rejilla con un título por día y un panel de filtros que se combinan: fecha (año, mes y día), personas, mascotas, etiquetas, automáticas y estrellas.
 - Visor completo: zoom donde está el ratón, lupa, GIF animados, datos de la foto (EXIF), tira de miniaturas y pantalla completa.
 - Organizar sencillo: etiquetas con niveles (Viajes › Teide), estrellas de 1 a 5 y el corazón de favoritas, que siguen a la foto aunque la muevas.
+- Etiquetas automáticas: MAFotos mira tus fotos en tu equipo y les pone lo que se ve (playa, montaña, comida, Navidad…; 42 de serie y las que añadas), sin internet; se escriben en las fotos y llegan al móvil.
 - Buscar y guardar: etiquetas, estrellas, fechas, carpeta, nombre y favoritas a la vez; la búsqueda guardada se rellena sola con las fotos nuevas.
 - Personas y mascotas: encuentra las caras de tus fotos (y tus perros y gatos), les pones nombre una vez y las reconoce en las demás, sin salir de tu equipo.
 - Álbumes con fotos elegidas a mano, en tu orden y con portada, organizados en categorías; también de golpe desde carpetas.
@@ -38,34 +39,35 @@ El PC y el móvil se emparejan con un código QR y hablan por la Wi-Fi, cifrado:
 |---|---|
 | Sistema | Windows 10 u 11 de 64 bits |
 | Instalación | Instalador para tu usuario, sin permisos de administrador, o ejecutable único que se copia y se abre; no hace falta instalar nada más. |
-| Espacio | Unos 600 MB (unos 190 MB son los modelos de reconocimiento de caras). |
-| Internet | Solo para el Mapa; todo lo demás, también el reconocimiento de caras, funciona sin conexión. |
+| Espacio | Unos 2 GB (unos 190 MB son los modelos de reconocimiento de caras y unos 750 MB los de las etiquetas automáticas). |
+| Internet | Solo para el Mapa; todo lo demás, también el reconocimiento de caras y las etiquetas automáticas, funciona sin conexión. |
 | Con el móvil | PC y móvil en la misma red; puertos 47980 (TCP y UDP) y 47981 (UDP) permitidos en el cortafuegos. |
 
 ### Capturas
 
 | | |
 |---|---|
-| ![Fotos por días](capturas/02-pc-pc_fotos.webp)<br>**Fotos por días.** Rejilla por días con filtros de año, mes, etiquetas y estrellas. | ![Carpetas](capturas/03-pc-pc_carpetas.webp)<br>**Carpetas.** Tus carpetas en árbol y sus fotos al lado. |
-| ![Visor](capturas/04-pc-pc_visor.webp)<br>**Visor.** Zoom, lupa, datos de la foto y tira de miniaturas. | ![Buscar y guardar](capturas/05-pc-pc_buscar.webp)<br>**Buscar y guardar.** Varios criterios a la vez y búsquedas que se rellenan solas. |
-| ![Álbumes](capturas/06-pc-pc_albumes.webp)<br>**Álbumes.** Fotos elegidas a mano, en tu orden, por categorías. | ![Editor](capturas/07-pc-pc_editor.webp)<br>**Editor.** Recorte, luz y color, curvas, filtros y retoques, en una copia nueva. |
-| ![Repetidas](capturas/08-pc-pc_repetidas.webp)<br>**Repetidas.** Las que se ven iguales o parecidas, con cuál quedarse. | ![Crear vídeo](capturas/09-pc-pc_video.webp)<br>**Crear vídeo.** Tus fotos con movimiento, transiciones, títulos y música. |
+| ![Fotos por días](capturas/02-pc-pc_fotos.webp)<br>**Fotos por días.** Rejilla por días con el panel de filtros: fecha, personas, mascotas, etiquetas y estrellas. | ![Etiquetas automáticas](capturas/03-pc-pc_etiquetas.webp)<br>**Etiquetas automáticas.** Lo que se ve en tus fotos, puesto solo y sin salir de tu equipo. |
+| ![Carpetas](capturas/04-pc-pc_carpetas.webp)<br>**Carpetas.** Tus carpetas en árbol y sus fotos al lado. | ![Visor](capturas/05-pc-pc_visor.webp)<br>**Visor.** Zoom, lupa, datos de la foto y tira de miniaturas. |
+| ![Buscar y guardar](capturas/06-pc-pc_buscar.webp)<br>**Buscar y guardar.** Varios criterios a la vez y búsquedas que se rellenan solas. | ![Álbumes](capturas/07-pc-pc_albumes.webp)<br>**Álbumes.** Fotos elegidas a mano, en tu orden, por categorías. |
+| ![Editor](capturas/08-pc-pc_editor.webp)<br>**Editor.** Recorte, luz y color, curvas, filtros y retoques, en una copia nueva. | ![Repetidas](capturas/09-pc-pc_repetidas.webp)<br>**Repetidas.** Las que se ven iguales o parecidas, con cuál quedarse. |
+| ![Crear vídeo](capturas/10-pc-pc_video.webp)<br>**Crear vídeo.** Tus fotos con movimiento, transiciones, títulos y música. |  |
 
-## Android 2.7.1
+## Android 3.3.0
 
-**Android 11 o superior** · [Página de la versión](https://github.com/MaSoft/MAFotos/releases/tag/android-v2.7.1)
+**Android 11 o superior** · [Página de la versión](https://github.com/MaSoft/MAFotos/releases/tag/android-v3.3.0)
 
-- **APK:** [`MAFotos-2.7.1.apk`](https://github.com/MaSoft/MAFotos/releases/download/android-v2.7.1/MAFotos-2.7.1.apk) · 55,2 MB · SHA-256 `6ee563066ac2d58a88fb11dac998c6d27eefd3f1e2618728fe4f065583602fef`
+- **APK:** [`MAFotos-3.3.0.apk`](https://github.com/MaSoft/MAFotos/releases/download/android-v3.3.0/MAFotos-3.3.0.apk) · 55,4 MB · SHA-256 `a94ddc3a9a28115cc139e3c318fa866be0c97f2ec99fd4d3ac3cdb86c1ac4b82`
 
 ### Qué hace
 - Visor práctico por carpetas, en rejilla o en árbol como están en el móvil; cada carpeta recuerda su orden.
 - Fotos de todo el móvil por días, con barra para ir rápido por meses y pellizco para cambiar las columnas.
-- Buscar mientras escribes y filtros en árbol: fecha, carpeta y las etiquetas, personas y mascotas que reconoció el PC.
+- Buscar mientras escribes y Búsqueda avanzada en todas las búsquedas: fecha, personas, mascotas, etiquetas a mano y automáticas del PC (juntas o alguna), carpeta, sitio, tipo, forma, duración, tamaño y cámara, todo combinado.
 - Visor con zoom, GIF, datos de la foto y dónde se hizo; teclas de volumen y bordes para pasar de foto.
-- Editar: recortar, girar, luz y color y filtros, guardando una copia.
-- Repetidas de todo el móvil o de una carpeta y Agrupar en subcarpetas por fecha, salida, lugar o parecidas.
+- Editar: recortar, girar, luz y color y filtros, y dibujar o escribir encima (flechas, formas, a mano y texto), guardando una copia.
+- Repetidas de todo el móvil o de una carpeta (también la misma foto hecha dos veces) y Agrupar en subcarpetas por fecha, salida, lugar o parecidas.
 - Presentación y Crear vídeo con tus fotos.
-- Mover, copiar, Papelera y eliminar definitivamente fotos y carpetas.
+- Mover, copiar, ocultar, Papelera y eliminar definitivamente fotos y carpetas.
 - Ver las carpetas del PC por la Wi-Fi, sin copiarlas.
 - Elegir foto desde otras apps: cuando otra app pide una foto, MAFotos la deja elegir por días o por carpetas.
 
@@ -82,9 +84,9 @@ El PC y el móvil se emparejan con un código QR y hablan por la Wi-Fi, cifrado:
 
 | | |
 |---|---|
-| ![Carpetas y fotos](capturas/10-movil-carpetas.webp)<br>**Carpetas y fotos.** Las carpetas del móvil y todas las fotos por días. | ![Visor](capturas/11-movil-visor.webp)<br>**Visor.** La foto en grande y sus datos. |
-| ![Buscar](capturas/12-movil-buscar.webp)<br>**Buscar.** Filtros en árbol con las etiquetas del PC. | ![Editar](capturas/13-movil-editar.webp)<br>**Editar.** Recortar y luz y color. |
-| ![Repetidas y Agrupar](capturas/14-movil-repetidas.webp)<br>**Repetidas y Agrupar.** Las fotos repetidas y repartir una carpeta en subcarpetas. | ![Vídeo y el PC](capturas/15-movil-video_pc.webp)<br>**Vídeo y el PC.** Crear vídeo con tus fotos y las carpetas del PC en el móvil. |
+| ![Carpetas y fotos](capturas/11-movil-carpetas.webp)<br>**Carpetas y fotos.** Las carpetas del móvil y todas las fotos por días. | ![Visor](capturas/12-movil-visor.webp)<br>**Visor.** La foto en grande y sus datos. |
+| ![Búsqueda avanzada](capturas/13-movil-buscar.webp)<br>**Búsqueda avanzada.** Todas las opciones combinadas, con las etiquetas automáticas del PC. | ![Editar y dibujar](capturas/14-movil-editar.webp)<br>**Editar y dibujar.** Recortar y dibujar o escribir encima de la foto. |
+| ![Repetidas y Agrupar](capturas/15-movil-repetidas.webp)<br>**Repetidas y Agrupar.** Las repetidas de una carpeta y repartir una carpeta en subcarpetas. | ![Vídeo y el PC](capturas/16-movil-video_pc.webp)<br>**Vídeo y el PC.** Crear vídeo con tus fotos y las carpetas del PC en el móvil. |
 
 ## Instalación y comprobación
 
