@@ -4,7 +4,7 @@ Visor y organizador de fotos para el ordenador y el móvil: tus carpetas por dí
 
 **Aplicación gratuita para Windows y Android desarrollada por [Masoft.es](https://masoft.es)**
 
-- **Windows 2.0.0:** [instalador](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.0.0/MAFotos_Setup_v2.0.0.exe) o [ejecutable único](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.0.0/MAFotos_v2.0.0.exe)
+- **Windows 2.3.0:** [instalador](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.3.0/MAFotos_Setup_v2.3.0.exe) o [ejecutable único](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.3.0/MAFotos_v2.3.0.exe)
 - **Android 3.3.0:** [APK](https://github.com/MaSoft/MAFotos/releases/download/android-v3.3.0/MAFotos-3.3.0.apk)
 
 Más información y los manuales también en [masoft.es](https://masoft.es/descargas.html#mafotos).
@@ -13,12 +13,12 @@ Más información y los manuales también en [masoft.es](https://masoft.es/desca
 
 El PC y el móvil se emparejan con un código QR y hablan por la Wi-Fi, cifrado: desde el móvil se ven las carpetas del PC sin copiarlas y el móvil recibe las etiquetas (también las automáticas), las personas y las mascotas para buscar. Las fotos no salen de tus equipos.
 
-## Windows 2.0.0
+## Windows 2.3.0
 
-**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MAFotos/releases/tag/escritorio-v2.0.0)
+**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MAFotos/releases/tag/escritorio-v2.3.0)
 
-- **Instalador:** [`MAFotos_Setup_v2.0.0.exe`](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.0.0/MAFotos_Setup_v2.0.0.exe) · 1,4 GB · SHA-256 `130cb13a0585e244296c4644b599e94a21e3568cfb93a555f38976f4e7b12f10`
-- **Ejecutable único (sin instalar):** [`MAFotos_v2.0.0.exe`](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.0.0/MAFotos_v2.0.0.exe) · 1,6 GB · SHA-256 `99f2e7ea85fa9a0323129923c790868f94da92e51c7b396cdb933b83943a46b8`
+- **Instalador:** [`MAFotos_Setup_v2.3.0.exe`](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.3.0/MAFotos_Setup_v2.3.0.exe) · 1,4 GB · SHA-256 `46b0a90f5f52d5db85d3860e05697541dd04356afb9132473eca0d8d23eb6093`
+- **Ejecutable único (sin instalar):** [`MAFotos_v2.3.0.exe`](https://github.com/MaSoft/MAFotos/releases/download/escritorio-v2.3.0/MAFotos_v2.3.0.exe) · 1,6 GB · SHA-256 `a42ef9957ed2fb8a053eadecb9c6225f2fd9765eb58e09034bb3ab1be27fc1be`
 
 ### Qué hace
 - Fotos por días: todo lo de tus carpetas en una rejilla con un título por día y un panel de filtros que se combinan: fecha (año, mes y día), personas, mascotas, etiquetas, automáticas y estrellas.
